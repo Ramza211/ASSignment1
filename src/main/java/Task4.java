@@ -1,9 +1,9 @@
 import java.util.Scanner;
 
 public class Task4 {
-    static long calls = 0;     // счётчик вызовов G
+    static long calls = 0;     
 
-    // G(0) = p, G(1) = q, G(n) = G(n-1) + G(n-2).
+   
     static long G(int n, long p, long q) {
         calls++;
 
