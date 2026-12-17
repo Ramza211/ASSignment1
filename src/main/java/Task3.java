@@ -15,7 +15,7 @@ public class Task3 {
         return (powLinear(a, n - 1, m) * (a % m)) % m;
     }
 
-    // a^n mod m по формуле a^n = (a^(n/2))^2, и ещё * a, если n нечётное.
+    
     static long powFast(long a, long n, long m) {
         fastCalls++;
 
@@ -53,7 +53,7 @@ public class Task3 {
         if (n < 0) { System.out.println("Error: n must be 0 or more"); return; }
         if (m <= 0) { System.out.println("Error: m must be more than 0"); return; }
         if (m > 3000000000L) { System.out.println("Error: m is too large, long would overflow"); return; }
-        a = (a % m + m) % m;       // теперь 0 <= a < m, даже если a было отрицательным
+        a = (a % m + m) % m;       
 
         long fast = powFast(a, n, m);
         System.out.println("fast:   " + fast + " (calls: " + fastCalls + ")");
